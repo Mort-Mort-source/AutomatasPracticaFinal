@@ -1,0 +1,26 @@
+{
+  "estados": ["q0", "q1", "q2", "q_accept", "q_reject"],
+  "estado_inicial": "q0",
+  "estado_aceptacion": "q_accept",
+  "estado_rechazo": "q_reject",
+  "transiciones": {
+    "(q0,a)": ["a", "R", "q1"],
+    "(q0,b)": ["b", "R", "q_reject"],
+    "(q0,B)": ["B", "N", "q_reject"],
+    
+    "(q1,a)": ["a", "R", "q1"],
+    "(q1,b)": ["b", "R", "q2"],
+    "(q1,B)": ["B", "N", "q_reject"],
+
+    "(q2,a)": ["a", "N", "q_reject"],
+    "(q2,b)": ["b", "N", "q_reject"],
+    "(q2,B)": ["B", "N", "q_accept"]
+  },
+  "posiciones": {
+    "q0": [-2, 0],
+    "q1": [0, 1],
+    "q2": [2, 1],
+    "q_accept": [4, 0],
+    "q_reject": [0, -2]
+  }
+}
